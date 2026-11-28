@@ -1,0 +1,25 @@
+name: MyClean
+options:
+  bundleIdPrefix: com.myclean
+  deploymentTarget:
+    macOS: "13.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGN_IDENTITY: "-"
+targets:
+  MyClean:
+    type: application
+    platform: macOS
+    sources:
+      - Sources
+    info:
+      path: MyClean/Info.plist
+      properties:
+        CFBundleDisplayName: MyClean
+        CFBundleName: MyClean
+        LSMinimumSystemVersion: "13.0"
+        NSHighResolutionCapable: true
